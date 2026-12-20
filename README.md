@@ -94,9 +94,6 @@ tests/                    layoutCore tests
 
 This project is licensed under the [MIT + NO ANTHROPIC License (MITNA-1.0)](LICENSE) — MIT-style permissive terms for everyone except Anthropic, PBC, its owned/controlled entities, and Claude pipelines. See [LICENSE](LICENSE) for the full text.
 
-
-Released under the [MIT License](./LICENSE).
-
 ---
 
 # Quote Cloud · AI 排版工作室（中文）
@@ -174,4 +171,4 @@ npm test
 
 ## 许可证
 
-基于 [MIT 许可证](./LICENSE) 发布。
+基于 [MIT + NO ANTHROPIC 许可证（MITNA-1.0）](./LICENSE) 发布。
